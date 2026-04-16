@@ -1,0 +1,12 @@
+{
+  "name": "Your Name",
+  "age": 0,
+  "email": "your.email@example.com",
+  "phone": "1234567890",
+  "address": "Your Address",
+  "city": "Your City",
+  "state": "Your State",
+  "country": "Your Country",
+  "isStudent": false,
+  "dateOfBirth": "YYYY-MM-DD"
+}
